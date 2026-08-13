@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Custom button CSS */
+.myBtn {
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    color: white;
+    background-color: #387ed1;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.myBtn:hover {
+    background-color: #333;
+}
+
+.createAccountBtn {
+    border-radius: 50px;
+}
+
+.createAccountBtn:hover {
+    background-color: #333;
+}
+/* ================= */
+
+/* === Navbar CSS === */
+.custom-nav-link {
+  position: relative;
+  transition: 0.3s ease;
+}
+
+
+/* hover */
+.custom-nav-link:hover {
+  color: #0d6efd !important;
+}
+
+
+/* active page */
+.custom-nav-link.active {
+  color: #0d6efd !important;
+  /* font-weight: 500; */
+}
+
+
+/* underline */
+/* .custom-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #0d6efd;
+  transition: 0.3s;
+} */
+
+
+/* .custom-nav-link:hover::after,
+.custom-nav-link.active::after {
+  width: 100%;
+} */
+
+/* ================= */
+
+section.containerWrapper {
+    padding-left: 180px;
+    padding-right: 180px;
+    margin-bottom: 120px;
+}
+
+header.containerWrapper {
+    padding-left: 180px;
+    padding-right: 180px;
+}
+
+footer.containerWrapper {
+    padding-left: 180px;
+    padding-right: 180px;
+    padding-top: 2px;
+}
+
+/* === Support CSS === */
+
+#supportHero {
+    background-color: #387ed1;
+    color: #fff;
+}
+
+#supportHero a {
+    color: white;
+}
+
+#supportWrapper {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 150px;
+}
+
+#supportHero input {
+    padding: 20px 20px;
+    border-radius: 5px;
+    width: 100%;
+    border: none;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* === Responsive CSS === */
+@media (max-width: 400px) {
+    section.containerWrapper {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    header.containerWrapper {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
